@@ -14,7 +14,7 @@ In this repository you will find solved c ++ exercises. Hope my solutions can he
 You can contact through my social networks or by email:
 
 - Personal mail 1:  hvb.cradle@gmail.com
-- Personal mail 2:  harrylexvb@gmail.com
+- Personal mail 2:  harrylex8@gmail.com
 - Institutional mail:  harold.villanueva@ucsp.edu.pe
 - Instagram: [HarryLexvb](https://www.instagram.com/harrylexvb/?hl=es-la%20%22Instagram%22 "HarryLexvb")
 
